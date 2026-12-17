@@ -1,0 +1,41 @@
+# Model weights / exported models / TensorRT engines
+*.pth
+*.pt
+*.onnx
+*.engine
+*.trt
+*.uff
+*.caffemodel
+weights/
+models/
+
+# Videos / large media
+*.mp4
+*.avi
+*.mov
+*.mkv
+VIDEO/
+
+# Documents
+*.docx
+*.pdf
+*.pptx
+
+# Benchmark frame dumps
+output_*/
+departure_frame_*.jpg
+frame_[0-9][0-9][0-9][0-9].jpg
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
